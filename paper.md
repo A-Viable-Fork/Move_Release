@@ -518,8 +518,9 @@ still show the drained marsh as growth. The account the farmer is paid on shows 
 What follows is design. It states what the move is built to do and the tests it would have to pass, and
 it makes no claim that the move would be adopted or would work.
 
-The trap, if it closes as argued, leaves a branch in which the hegemon leads a change of game to one
-scored in net energy. Three requirements follow for any design on that branch. The new game has to score
+The trap argues that the move may be necessary and sets its type: where its conditions hold, the branch
+left is a change of game the hegemon leads, to one scored in net energy. Three requirements follow for
+any design of that type. The new game has to score
 net energy, function by function, so that winning it differs from throughput under a new name. The
 hegemon has to be able to win it by its own measure, so that the second condition does not fire. And
 raising the score has to cost at least as much as raising what it scores. Of the identity's terms the
