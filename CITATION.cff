@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you cite this paper, cite it as below."
+type: software
+title: "A Thermodynamic Trap: The trap and the move"
+authors:
+  - name: "A-Viable-Fork"
+license: CC-BY-4.0
+repository-code: "https://github.com/A-Viable-Fork/Move_Release"
+preferred-citation:
+  type: report
+  title: "A Thermodynamic Trap: The trap and the move"
+  authors:
+    - name: "A-Viable-Fork"
+  year: 2026
+  url: "https://github.com/A-Viable-Fork/Move_Release"
+  notes: "Working paper, Move Release of 2026-11-25"
