@@ -1,0 +1,16 @@
+{
+  "dirs": {
+    ".": "A generated release of the paper on the thermodynamic trap and the move, exported from a longer work."
+  },
+  "docs": {
+    "README.md": "What the release is, how it was generated, and how to check it against its source.",
+    "paper.md": "The paper, generated from the source named in source.lock.json; not edited here.",
+    "references.bib": "The paper's references, exported with it.",
+    "source.lock.json": "The source repository, commit and path the release was exported from, with the hash of each exported file.",
+    "CITATION.cff": "Citation metadata.",
+    ".zenodo.json": "Metadata for archiving the release on Zenodo.",
+    "LICENSE": "The license.",
+    "infra.json": "Which of the shared kit's checks this repository runs.",
+    "infra.lock.json": "Pins the vendored kit in .infra/ to a Repo-Infrastructure commit; written by its vendor tool."
+  }
+}
